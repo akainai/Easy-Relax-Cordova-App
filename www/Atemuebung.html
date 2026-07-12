@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atemübung</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="cordova.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/Atemuebung.js" defer></script>
+</head>
+<body>
+  <div id="appShell"></div>
+  <main class="page-content">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:18px">Übung läuft</div>
+      <div class="content">
+        <div class="breath-box">
+          <div id="runde" class="round-label">Runde 1 von 5</div>
+          <div id="phase" class="phase">Einatmen</div>
+          <div id="sekunden" class="seconds">0 Sekunden</div>
+          <div id="kreis" class="circle"></div>
+          <div id="runden" class="rounds"></div>
+        </div>
+        <div class="actions">
+          <button id="pauseButton" onclick="pauseWechseln()">Pause</button>
+          <button onclick="uebungBeenden()">Beenden</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.getElementById("appShell").innerHTML =
+        appShell("Atem\u00fcbung", "atem", "Uebungsdetails.html");
+    });
+  </script>
+</body>
+</html>

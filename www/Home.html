@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="cordova.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/Home.js" defer></script>
+</head>
+<body>
+  <div id="appShell"></div>
+  <main class="page-content">
+    <div class="container">
+      <div class="welcome">Welcome<small id="name"></small></div>
+      <h1>Heutige Übungen</h1>
+      <div id="uebungsbereich" class="content"></div>
+      <a id="auswahlLink" class="nav-link bottom" href="Uebungsliste.html">Übungen auswählen</a>
+    </div>
+  </main>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.getElementById("appShell").innerHTML =
+        appShell("Home", "home", "");
+    });
+  </script>
+</body>
+</html>
